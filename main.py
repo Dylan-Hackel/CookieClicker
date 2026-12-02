@@ -12,12 +12,12 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 pygame.init()                                      # Start PyGame so we can use it
 screen = pygame.display.set_mode((600, 700))       # Create a 600 by 700 pixel window
-pygame.display.set_caption("Pioneer Clicker")      # Text shown in the window's title bar
+pygame.display.set_caption("Pete's Pioneer Clicker")      # Text shown in the window's title bar
 font = pygame.font.Font(None, 48)                  # Default font, size 48, used for drawing text
 clock = pygame.time.Clock()                        # Controls how fast the game loop runs
 
 # Load the two images the game needs.
-click_img = pygame.image.load("cookie.png")
+click_img = pygame.image.load("pete.png")
 logo_img = pygame.image.load("Store.png")
 
 # A "rect" is a rectangle that holds the position and size of an image.
@@ -55,7 +55,7 @@ while running:
 
     # --- Draw everything to the screen ---
     # Always fill the background first, otherwise old frames stay visible.
-    screen.fill((255, 255, 255))                   # White background. Colors are (Red, Green, Blue).
+    screen.fill((22, 79, 146))                   # White background. Colors are (Red, Green, Blue).
 
     # blit means "paste this image onto the screen at this position".
     screen.blit(click_img, click_rect)
